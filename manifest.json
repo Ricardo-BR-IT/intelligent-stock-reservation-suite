@@ -1,0 +1,27 @@
+{
+  "slug": "intelligent-stock-reservation-suite",
+  "name": "Intelligent Stock Reservation Suite",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Inventory Management",
+  "pitch_summary": "Reduce stockouts by 30% and optimize multi-channel inventory with real-time data integration, ensuring accurate fulfillment and maximizing sales opportunities.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "reserve_stock_multi_channel",
+    "audit_inventory_levels",
+    "calculate_fulfillment_costs"
+  ],
+  "sample_payload": {
+    "product_id": "12345",
+    "requested_quantity": 10,
+    "channel": "Mercado Livre",
+    "current_stock": 50,
+    "lead_time_days": 2,
+    "is_seasonal": true
+  },
+  "scopes": [
+    "read_inventory",
+    "write_orders",
+    "manage_channels"
+  ],
+  "payment_url": "https://buy.stripe.com/eVq28t1RL2hQ0hKbAn9N21Q"
+}
